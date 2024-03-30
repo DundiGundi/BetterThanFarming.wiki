@@ -6,6 +6,10 @@ You can consume it.
 You can consume it. 
 
 ![image](https://github.com/DundiGundi/BetterThanFarming/assets/106432167/aa3dd194-6c37-4efc-8718-69610b5249e3)
+## Potato and Baked Potato
+You can consume it or bake it to get the baked potato, that heals more
+
+![image](https://github.com/DundiGundi/BetterThanFarming/assets/106432167/67196928-7662-4910-81e5-724506f0bdcb)
 ##  Watermelon Slice
 You can consume it and get the [seeds](https://github.com/DundiGundi/BetterThanFarming/wiki/Crops#watermelon-seeds) after.
 
