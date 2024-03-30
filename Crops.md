@@ -1,4 +1,8 @@
 # Plants
+## The comically large Turnip
+You can break the plant to get the [turnip]().
+
+![image](https://github.com/DundiGundi/BetterThanFarming/assets/106432167/0c48e864-17b9-4b10-81a8-7c7f7bb2d711)
 ## Scallion (Plant)
 You can break the plant holding a [knife](https://github.com/DundiGundi/BetterThanFarming/wiki/Tools-and-utensils#knife) to get [scallions](https://github.com/DundiGundi/BetterThanFarming/wiki/Simple-Foods#scallion-item).
 
