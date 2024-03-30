@@ -1,3 +1,7 @@
+## Turnip
+You can consume it.
+
+![image](https://github.com/DundiGundi/BetterThanFarming/assets/106432167/1c2e744e-6f11-476b-a940-5e038d9231c0)
 ## Scallion (Item)
 You can consume it. 
 
